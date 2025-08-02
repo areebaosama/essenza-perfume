@@ -1,0 +1,112 @@
+body {
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(to right, #fff0f5, #ffe4e1);
+      overflow-x: hidden;
+    }
+
+    .navbar {
+      background: linear-gradient(to right, #ffafbd, #ffc3a0);
+      padding: 1rem 0;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #fff !important;
+      letter-spacing: 1px;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      margin: 0 10px;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0;
+      height: 2px;
+      background-color: #fff;
+      transition: width 0.3s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+     }
+ /* .hero {
+      height: 100vh;
+      background: url('images/hero.jpg') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: white;
+      text-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      animation: fadeInUp 2s ease-in-out;
+    } */ 
+        .hero-section {
+      padding: 100px 0 60px;
+      background: linear-gradient(to right, #fff7f3, #fbeee6);
+    }
+
+    .hero-text h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    .hero-image img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-light {
+      background-color: #fff;
+      border: 2px solid #333;
+      color: #000;
+      transition: 0.3s;
+    }
+
+    .btn-light:hover {
+      background-color: #333;
+      color: #fff;
+    }
+@keyframes fadeSlideOut {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-text, .hero-image {
+  animation: fadeSlideOut 1.5s ease-in-out both;
+}
+
